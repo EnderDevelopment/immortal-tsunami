@@ -1,0 +1,9 @@
+{
+  "resource_pack_name": "ImmortalTsunamiSword_RP",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "immortal_tsunami_sword": {
+      "textures": "textures/items/immortal_tsunami_sword"
+    }
+  }
+}

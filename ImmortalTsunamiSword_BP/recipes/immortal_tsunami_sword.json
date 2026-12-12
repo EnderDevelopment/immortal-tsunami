@@ -1,0 +1,25 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "tsunami:immortal_tsunami_sword_recipe"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "SHW",
+      "PTT",
+      "NPN"
+    ],
+    "key": {
+      "S": {"item": "minecraft:nether_star"},
+      "H": {"item": "minecraft:heart_of_the_sea"},
+      "W": {"item": "minecraft:water_bucket"},
+      "P": {"item": "minecraft:nautilus_shell"},
+      "T": {"item": "minecraft:trident"},
+      "N": {"item": "minecraft:netherite_ingot"}
+    },
+    "result": {
+      "item": "tsunami:immortal_tsunami_sword"
+    }
+  }
+}

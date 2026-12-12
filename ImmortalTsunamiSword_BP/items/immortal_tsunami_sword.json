@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "tsunami:immortal_tsunami_sword",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.sword"
+      }
+    },
+    "components": {
+      "minecraft:max_stack_size": 1,
+      "minecraft:durability": {
+        "max_durability": 12000
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:icon": "immortal_tsunami_sword",
+      "minecraft:display_name": {
+        "value": "Immortal Tsunami Sword"
+      },
+      "minecraft:damage": 14,
+      "minecraft:enchantable": {
+        "value": 15,
+        "slot": "sword"
+      },
+      "minecraft:repairable": {
+        "repair_items": [
+          {
+            "items": ["minecraft:heart_of_the_sea"],
+            "repair_amount": "context.other->q.remaining_durability + 0.25 * context.other->q.max_durability"
+          }
+        ]
+      },
+      "minecraft:can_destroy_in_creative": false
+    }
+  }
+}
